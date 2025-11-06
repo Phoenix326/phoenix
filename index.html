@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phoenix Blackjack Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🔥 Phoenix Blackjack Counter</h1>
+    <div class="bankroll">
+      <label>Bankroll (₹): </label>
+      <input id="bankroll" type="number" value="20000" />
+    </div>
+    <div class="cards">
+      <h2>Dealer's Card</h2>
+      <select id="dealerCard"></select>
+      <h2>Your Cards</h2>
+      <select id="playerCard1"></select>
+      <select id="playerCard2"></select>
+    </div>
+    <button onclick="analyze()">Get Move</button>
+    <div class="result">
+      <h3 id="advice"></h3>
+      <p id="count"></p>
+      <p id="bet"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
